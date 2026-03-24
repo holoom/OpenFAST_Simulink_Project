@@ -1,0 +1,1802 @@
+{
+	"HasWind": true,
+	"RotSpeeds": [
+		5.0096407,
+		5.404106,
+		6.1970162,
+		7.228738,
+		7.4444723,
+		7.4361167,
+		7.532724,
+		7.517445,
+		7.502962,
+		7.4896727,
+		7.5243683,
+		7.5125113,
+		7.499142,
+		7.5088506,
+		7.510283,
+		7.507498,
+		7.4993014
+	],
+	"WindSpeeds": [
+		3,
+		4,
+		5,
+		6,
+		7,
+		8,
+		9,
+		10,
+		11,
+		12,
+		13,
+		14,
+		15,
+		16,
+		17,
+		18,
+		21
+	],
+	"Lines": [
+		{
+			"ID": 0,
+			"Label": "Line 1",
+			"Color": "#934a84",
+			"Dash": null,
+			"Hidden": false,
+			"Points": [
+				{
+					"Line": 0,
+					"OpPtID": 4,
+					"ModeID": 0,
+					"RotSpeed": 7.4444723,
+					"WindSpeed": 7,
+					"NaturalFreqHz": 0.0019184201,
+					"DampedFreqHz": 0.0018846074,
+					"DampingRatio": 0.18692228
+				},
+				{
+					"Line": 0,
+					"OpPtID": 5,
+					"ModeID": 0,
+					"RotSpeed": 7.4361167,
+					"WindSpeed": 8,
+					"NaturalFreqHz": 0.0016439004,
+					"DampedFreqHz": 0.001638115,
+					"DampingRatio": 0.08382197
+				},
+				{
+					"Line": 0,
+					"OpPtID": 16,
+					"ModeID": 14,
+					"RotSpeed": 7.4993014,
+					"WindSpeed": 21,
+					"NaturalFreqHz": 0.13788638,
+					"DampedFreqHz": 0.041773144,
+					"DampingRatio": 0.9530054
+				}
+			]
+		},
+		{
+			"ID": 1,
+			"Label": "Line 2",
+			"Color": "#9c6046",
+			"Dash": null,
+			"Hidden": false,
+			"Points": [
+				{
+					"Line": 1,
+					"OpPtID": 0,
+					"ModeID": 137,
+					"RotSpeed": 5.0096407,
+					"WindSpeed": 3,
+					"NaturalFreqHz": 0.72603536,
+					"DampedFreqHz": 0.38291994,
+					"DampingRatio": 0.84960955
+				},
+				{
+					"Line": 1,
+					"OpPtID": 1,
+					"ModeID": 144,
+					"RotSpeed": 5.404106,
+					"WindSpeed": 4,
+					"NaturalFreqHz": 0.734647,
+					"DampedFreqHz": 0.27292913,
+					"DampingRatio": 0.9284287
+				},
+				{
+					"Line": 1,
+					"OpPtID": 3,
+					"ModeID": 43,
+					"RotSpeed": 7.228738,
+					"WindSpeed": 6,
+					"NaturalFreqHz": 0.36661038,
+					"DampedFreqHz": 0.003960927,
+					"DampingRatio": 0.99994165
+				},
+				{
+					"Line": 1,
+					"OpPtID": 4,
+					"ModeID": 44,
+					"RotSpeed": 7.4444723,
+					"WindSpeed": 7,
+					"NaturalFreqHz": 0.35544717,
+					"DampedFreqHz": 0.0049204933,
+					"DampingRatio": 0.99990416
+				},
+				{
+					"Line": 1,
+					"OpPtID": 5,
+					"ModeID": 55,
+					"RotSpeed": 7.4361167,
+					"WindSpeed": 8,
+					"NaturalFreqHz": 0.3635919,
+					"DampedFreqHz": 0.005521625,
+					"DampingRatio": 0.99988467
+				},
+				{
+					"Line": 1,
+					"OpPtID": 6,
+					"ModeID": 47,
+					"RotSpeed": 7.532724,
+					"WindSpeed": 9,
+					"NaturalFreqHz": 0.3691426,
+					"DampedFreqHz": 0.006037583,
+					"DampingRatio": 0.99986625
+				},
+				{
+					"Line": 1,
+					"OpPtID": 7,
+					"ModeID": 49,
+					"RotSpeed": 7.517445,
+					"WindSpeed": 10,
+					"NaturalFreqHz": 0.38762647,
+					"DampedFreqHz": 0.0067672804,
+					"DampingRatio": 0.9998476
+				},
+				{
+					"Line": 1,
+					"OpPtID": 8,
+					"ModeID": 48,
+					"RotSpeed": 7.502962,
+					"WindSpeed": 11,
+					"NaturalFreqHz": 0.36553508,
+					"DampedFreqHz": 0.0055298987,
+					"DampingRatio": 0.99988556
+				},
+				{
+					"Line": 1,
+					"OpPtID": 9,
+					"ModeID": 46,
+					"RotSpeed": 7.4896727,
+					"WindSpeed": 12,
+					"NaturalFreqHz": 0.35288498,
+					"DampedFreqHz": 0.0042635947,
+					"DampingRatio": 0.999927
+				},
+				{
+					"Line": 1,
+					"OpPtID": 10,
+					"ModeID": 41,
+					"RotSpeed": 7.5243683,
+					"WindSpeed": 13,
+					"NaturalFreqHz": 0.342741,
+					"DampedFreqHz": 0.0033149847,
+					"DampingRatio": 0.9999532
+				},
+				{
+					"Line": 1,
+					"OpPtID": 11,
+					"ModeID": 40,
+					"RotSpeed": 7.5125113,
+					"WindSpeed": 14,
+					"NaturalFreqHz": 0.33631575,
+					"DampedFreqHz": 0.0025523696,
+					"DampingRatio": 0.9999712
+				},
+				{
+					"Line": 1,
+					"OpPtID": 12,
+					"ModeID": 44,
+					"RotSpeed": 7.499142,
+					"WindSpeed": 15,
+					"NaturalFreqHz": 0.33150238,
+					"DampedFreqHz": 0.0019049824,
+					"DampingRatio": 0.9999835
+				},
+				{
+					"Line": 1,
+					"OpPtID": 13,
+					"ModeID": 43,
+					"RotSpeed": 7.5088506,
+					"WindSpeed": 16,
+					"NaturalFreqHz": 0.3263322,
+					"DampedFreqHz": 0.0013016212,
+					"DampingRatio": 0.9999921
+				},
+				{
+					"Line": 1,
+					"OpPtID": 14,
+					"ModeID": 35,
+					"RotSpeed": 7.510283,
+					"WindSpeed": 17,
+					"NaturalFreqHz": 0.32210582,
+					"DampedFreqHz": 0.00075658684,
+					"DampingRatio": 0.99999726
+				},
+				{
+					"Line": 1,
+					"OpPtID": 15,
+					"ModeID": 41,
+					"RotSpeed": 7.507498,
+					"WindSpeed": 18,
+					"NaturalFreqHz": 0.3168847,
+					"DampedFreqHz": 0.00022872527,
+					"DampingRatio": 0.99999976
+				},
+				{
+					"Line": 1,
+					"OpPtID": 16,
+					"ModeID": 36,
+					"RotSpeed": 7.4993014,
+					"WindSpeed": 21,
+					"NaturalFreqHz": 0.2919293,
+					"DampedFreqHz": 0.0010315856,
+					"DampingRatio": 0.99999374
+				}
+			]
+		},
+		{
+			"ID": 2,
+			"Label": "Line 3",
+			"Color": "#658c3f",
+			"Dash": null,
+			"Hidden": false,
+			"Points": [
+				{
+					"Line": 2,
+					"OpPtID": 0,
+					"ModeID": 46,
+					"RotSpeed": 5.0096407,
+					"WindSpeed": 3,
+					"NaturalFreqHz": 0.36407554,
+					"DampedFreqHz": 0.36407346,
+					"DampingRatio": 0.0033856337
+				},
+				{
+					"Line": 2,
+					"OpPtID": 1,
+					"ModeID": 51,
+					"RotSpeed": 5.404106,
+					"WindSpeed": 4,
+					"NaturalFreqHz": 0.36395878,
+					"DampedFreqHz": 0.36395666,
+					"DampingRatio": 0.003404434
+				},
+				{
+					"Line": 2,
+					"OpPtID": 2,
+					"ModeID": 50,
+					"RotSpeed": 6.1970162,
+					"WindSpeed": 5,
+					"NaturalFreqHz": 0.36378893,
+					"DampedFreqHz": 0.36378682,
+					"DampingRatio": 0.003409211
+				},
+				{
+					"Line": 2,
+					"OpPtID": 3,
+					"ModeID": 42,
+					"RotSpeed": 7.228738,
+					"WindSpeed": 6,
+					"NaturalFreqHz": 0.363593,
+					"DampedFreqHz": 0.363591,
+					"DampingRatio": 0.0033479899
+				},
+				{
+					"Line": 2,
+					"OpPtID": 4,
+					"ModeID": 45,
+					"RotSpeed": 7.4444723,
+					"WindSpeed": 7,
+					"NaturalFreqHz": 0.3635189,
+					"DampedFreqHz": 0.36351696,
+					"DampingRatio": 0.003281439
+				},
+				{
+					"Line": 2,
+					"OpPtID": 5,
+					"ModeID": 54,
+					"RotSpeed": 7.4361167,
+					"WindSpeed": 8,
+					"NaturalFreqHz": 0.36352998,
+					"DampedFreqHz": 0.36352804,
+					"DampingRatio": 0.0032736587
+				},
+				{
+					"Line": 2,
+					"OpPtID": 6,
+					"ModeID": 46,
+					"RotSpeed": 7.532724,
+					"WindSpeed": 9,
+					"NaturalFreqHz": 0.36358327,
+					"DampedFreqHz": 0.3635814,
+					"DampingRatio": 0.0032242606
+				},
+				{
+					"Line": 2,
+					"OpPtID": 7,
+					"ModeID": 43,
+					"RotSpeed": 7.517445,
+					"WindSpeed": 10,
+					"NaturalFreqHz": 0.36366412,
+					"DampedFreqHz": 0.36366224,
+					"DampingRatio": 0.0032024495
+				},
+				{
+					"Line": 2,
+					"OpPtID": 8,
+					"ModeID": 47,
+					"RotSpeed": 7.502962,
+					"WindSpeed": 11,
+					"NaturalFreqHz": 0.36358267,
+					"DampedFreqHz": 0.36358067,
+					"DampingRatio": 0.0033338044
+				},
+				{
+					"Line": 2,
+					"OpPtID": 9,
+					"ModeID": 49,
+					"RotSpeed": 7.4896727,
+					"WindSpeed": 12,
+					"NaturalFreqHz": 0.3635595,
+					"DampedFreqHz": 0.3635572,
+					"DampingRatio": 0.003564223
+				},
+				{
+					"Line": 2,
+					"OpPtID": 10,
+					"ModeID": 47,
+					"RotSpeed": 7.5243683,
+					"WindSpeed": 13,
+					"NaturalFreqHz": 0.36358383,
+					"DampedFreqHz": 0.36358127,
+					"DampingRatio": 0.0037500942
+				},
+				{
+					"Line": 2,
+					"OpPtID": 11,
+					"ModeID": 46,
+					"RotSpeed": 7.5125113,
+					"WindSpeed": 14,
+					"NaturalFreqHz": 0.36362407,
+					"DampedFreqHz": 0.3636213,
+					"DampingRatio": 0.003907531
+				},
+				{
+					"Line": 2,
+					"OpPtID": 12,
+					"ModeID": 49,
+					"RotSpeed": 7.499142,
+					"WindSpeed": 15,
+					"NaturalFreqHz": 0.363659,
+					"DampedFreqHz": 0.363656,
+					"DampingRatio": 0.004046466
+				},
+				{
+					"Line": 2,
+					"OpPtID": 13,
+					"ModeID": 52,
+					"RotSpeed": 7.5088506,
+					"WindSpeed": 16,
+					"NaturalFreqHz": 0.36369726,
+					"DampedFreqHz": 0.36369407,
+					"DampingRatio": 0.0041942145
+				},
+				{
+					"Line": 2,
+					"OpPtID": 14,
+					"ModeID": 45,
+					"RotSpeed": 7.510283,
+					"WindSpeed": 17,
+					"NaturalFreqHz": 0.3637409,
+					"DampedFreqHz": 0.36373752,
+					"DampingRatio": 0.004306892
+				},
+				{
+					"Line": 2,
+					"OpPtID": 15,
+					"ModeID": 50,
+					"RotSpeed": 7.507498,
+					"WindSpeed": 18,
+					"NaturalFreqHz": 0.36377445,
+					"DampedFreqHz": 0.36377093,
+					"DampingRatio": 0.004400702
+				},
+				{
+					"Line": 2,
+					"OpPtID": 16,
+					"ModeID": 49,
+					"RotSpeed": 7.4993014,
+					"WindSpeed": 21,
+					"NaturalFreqHz": 0.36386073,
+					"DampedFreqHz": 0.36385667,
+					"DampingRatio": 0.004725105
+				}
+			]
+		},
+		{
+			"ID": 3,
+			"Label": "Line 4",
+			"Color": "#489d87",
+			"Dash": null,
+			"Hidden": false,
+			"Points": [
+				{
+					"Line": 3,
+					"OpPtID": 0,
+					"ModeID": 108,
+					"RotSpeed": 5.0096407,
+					"WindSpeed": 3,
+					"NaturalFreqHz": 0.6219986,
+					"DampedFreqHz": 0.27580553,
+					"DampingRatio": 0.8963148
+				},
+				{
+					"Line": 3,
+					"OpPtID": 1,
+					"ModeID": 110,
+					"RotSpeed": 5.404106,
+					"WindSpeed": 4,
+					"NaturalFreqHz": 0.6363681,
+					"DampedFreqHz": 0.112761706,
+					"DampingRatio": 0.9841756
+				},
+				{
+					"Line": 3,
+					"OpPtID": 2,
+					"ModeID": 77,
+					"RotSpeed": 6.1970162,
+					"WindSpeed": 5,
+					"NaturalFreqHz": 0.49632668,
+					"DampedFreqHz": 0.0048368983,
+					"DampingRatio": 0.9999525
+				},
+				{
+					"Line": 3,
+					"OpPtID": 3,
+					"ModeID": 82,
+					"RotSpeed": 7.228738,
+					"WindSpeed": 6,
+					"NaturalFreqHz": 0.53357553,
+					"DampedFreqHz": 0.5334354,
+					"DampingRatio": 0.022914626
+				},
+				{
+					"Line": 3,
+					"OpPtID": 4,
+					"ModeID": 79,
+					"RotSpeed": 7.4444723,
+					"WindSpeed": 7,
+					"NaturalFreqHz": 0.53645927,
+					"DampedFreqHz": 0.5363102,
+					"DampingRatio": 0.023569686
+				},
+				{
+					"Line": 3,
+					"OpPtID": 5,
+					"ModeID": 96,
+					"RotSpeed": 7.4361167,
+					"WindSpeed": 8,
+					"NaturalFreqHz": 0.5361526,
+					"DampedFreqHz": 0.535997,
+					"DampingRatio": 0.024094492
+				},
+				{
+					"Line": 3,
+					"OpPtID": 6,
+					"ModeID": 83,
+					"RotSpeed": 7.532724,
+					"WindSpeed": 9,
+					"NaturalFreqHz": 0.53512216,
+					"DampedFreqHz": 0.53497815,
+					"DampingRatio": 0.023195
+				},
+				{
+					"Line": 3,
+					"OpPtID": 8,
+					"ModeID": 85,
+					"RotSpeed": 7.502962,
+					"WindSpeed": 11,
+					"NaturalFreqHz": 0.5356321,
+					"DampedFreqHz": 0.5354833,
+					"DampingRatio": 0.023570092
+				},
+				{
+					"Line": 3,
+					"OpPtID": 9,
+					"ModeID": 86,
+					"RotSpeed": 7.4896727,
+					"WindSpeed": 12,
+					"NaturalFreqHz": 0.53386295,
+					"DampedFreqHz": 0.5337052,
+					"DampingRatio": 0.02431197
+				},
+				{
+					"Line": 3,
+					"OpPtID": 11,
+					"ModeID": 86,
+					"RotSpeed": 7.5125113,
+					"WindSpeed": 14,
+					"NaturalFreqHz": 0.5367047,
+					"DampedFreqHz": 0.5365672,
+					"DampingRatio": 0.022633765
+				},
+				{
+					"Line": 3,
+					"OpPtID": 13,
+					"ModeID": 88,
+					"RotSpeed": 7.5088506,
+					"WindSpeed": 16,
+					"NaturalFreqHz": 0.53603524,
+					"DampedFreqHz": 0.5358907,
+					"DampingRatio": 0.023218647
+				},
+				{
+					"Line": 3,
+					"OpPtID": 14,
+					"ModeID": 84,
+					"RotSpeed": 7.510283,
+					"WindSpeed": 17,
+					"NaturalFreqHz": 0.5361259,
+					"DampedFreqHz": 0.53599757,
+					"DampingRatio": 0.021878308
+				}
+			]
+		},
+		{
+			"ID": 4,
+			"Label": "Line 5",
+			"Color": "#7987c7",
+			"Dash": null,
+			"Hidden": false,
+			"Points": [
+				{
+					"Line": 4,
+					"OpPtID": 0,
+					"ModeID": 138,
+					"RotSpeed": 5.0096407,
+					"WindSpeed": 3,
+					"NaturalFreqHz": 0.7276216,
+					"DampedFreqHz": 0.38232586,
+					"DampingRatio": 0.850827
+				},
+				{
+					"Line": 4,
+					"OpPtID": 1,
+					"ModeID": 147,
+					"RotSpeed": 5.404106,
+					"WindSpeed": 4,
+					"NaturalFreqHz": 0.7399089,
+					"DampedFreqHz": 0.2710088,
+					"DampingRatio": 0.93050736
+				},
+				{
+					"Line": 4,
+					"OpPtID": 2,
+					"ModeID": 208,
+					"RotSpeed": 6.1970162,
+					"WindSpeed": 5,
+					"NaturalFreqHz": 1.1604784,
+					"DampedFreqHz": 0.002136008,
+					"DampingRatio": 0.99999833
+				},
+				{
+					"Line": 4,
+					"OpPtID": 3,
+					"ModeID": 205,
+					"RotSpeed": 7.228738,
+					"WindSpeed": 6,
+					"NaturalFreqHz": 1.3249884,
+					"DampedFreqHz": 1.2225176,
+					"DampingRatio": 0.3856075
+				},
+				{
+					"Line": 4,
+					"OpPtID": 4,
+					"ModeID": 196,
+					"RotSpeed": 7.4444723,
+					"WindSpeed": 7,
+					"NaturalFreqHz": 1.307239,
+					"DampedFreqHz": 1.2052144,
+					"DampingRatio": 0.38729918
+				},
+				{
+					"Line": 4,
+					"OpPtID": 5,
+					"ModeID": 212,
+					"RotSpeed": 7.4361167,
+					"WindSpeed": 8,
+					"NaturalFreqHz": 1.3043659,
+					"DampedFreqHz": 1.2024956,
+					"DampingRatio": 0.38742673
+				},
+				{
+					"Line": 4,
+					"OpPtID": 6,
+					"ModeID": 198,
+					"RotSpeed": 7.532724,
+					"WindSpeed": 9,
+					"NaturalFreqHz": 1.297933,
+					"DampedFreqHz": 1.1961659,
+					"DampingRatio": 0.3881578
+				},
+				{
+					"Line": 4,
+					"OpPtID": 7,
+					"ModeID": 194,
+					"RotSpeed": 7.517445,
+					"WindSpeed": 10,
+					"NaturalFreqHz": 1.2956464,
+					"DampedFreqHz": 1.1943296,
+					"DampingRatio": 0.3876607
+				},
+				{
+					"Line": 4,
+					"OpPtID": 8,
+					"ModeID": 211,
+					"RotSpeed": 7.502962,
+					"WindSpeed": 11,
+					"NaturalFreqHz": 1.303322,
+					"DampedFreqHz": 1.2009592,
+					"DampingRatio": 0.38847315
+				},
+				{
+					"Line": 4,
+					"OpPtID": 9,
+					"ModeID": 209,
+					"RotSpeed": 7.4896727,
+					"WindSpeed": 12,
+					"NaturalFreqHz": 1.3145133,
+					"DampedFreqHz": 1.2125406,
+					"DampingRatio": 0.3861751
+				},
+				{
+					"Line": 4,
+					"OpPtID": 10,
+					"ModeID": 195,
+					"RotSpeed": 7.5243683,
+					"WindSpeed": 13,
+					"NaturalFreqHz": 1.3183975,
+					"DampedFreqHz": 1.2177042,
+					"DampingRatio": 0.38329858
+				},
+				{
+					"Line": 4,
+					"OpPtID": 11,
+					"ModeID": 213,
+					"RotSpeed": 7.5125113,
+					"WindSpeed": 14,
+					"NaturalFreqHz": 1.3216268,
+					"DampedFreqHz": 1.2228605,
+					"DampingRatio": 0.37931138
+				},
+				{
+					"Line": 4,
+					"OpPtID": 12,
+					"ModeID": 210,
+					"RotSpeed": 7.499142,
+					"WindSpeed": 15,
+					"NaturalFreqHz": 1.3255308,
+					"DampedFreqHz": 1.2290355,
+					"DampingRatio": 0.37456018
+				},
+				{
+					"Line": 4,
+					"OpPtID": 13,
+					"ModeID": 205,
+					"RotSpeed": 7.5088506,
+					"WindSpeed": 16,
+					"NaturalFreqHz": 1.3287356,
+					"DampedFreqHz": 1.2347763,
+					"DampingRatio": 0.36935917
+				},
+				{
+					"Line": 4,
+					"OpPtID": 14,
+					"ModeID": 205,
+					"RotSpeed": 7.510283,
+					"WindSpeed": 17,
+					"NaturalFreqHz": 1.3317754,
+					"DampedFreqHz": 1.2406534,
+					"DampingRatio": 0.36354005
+				},
+				{
+					"Line": 4,
+					"OpPtID": 15,
+					"ModeID": 213,
+					"RotSpeed": 7.507498,
+					"WindSpeed": 18,
+					"NaturalFreqHz": 1.3327805,
+					"DampedFreqHz": 1.2445763,
+					"DampingRatio": 0.3577446
+				},
+				{
+					"Line": 4,
+					"OpPtID": 16,
+					"ModeID": 200,
+					"RotSpeed": 7.4993014,
+					"WindSpeed": 21,
+					"NaturalFreqHz": 1.3187039,
+					"DampedFreqHz": 1.2383955,
+					"DampingRatio": 0.3436426
+				}
+			]
+		},
+		{
+			"ID": 5,
+			"Label": "Line 6",
+			"Color": "#c076b1",
+			"Dash": null,
+			"Hidden": false,
+			"Points": [
+				{
+					"Line": 5,
+					"OpPtID": 0,
+					"ModeID": 149,
+					"RotSpeed": 5.0096407,
+					"WindSpeed": 3,
+					"NaturalFreqHz": 0.7517608,
+					"DampedFreqHz": 0.7516574,
+					"DampingRatio": 0.016578559
+				},
+				{
+					"Line": 5,
+					"OpPtID": 1,
+					"ModeID": 153,
+					"RotSpeed": 5.404106,
+					"WindSpeed": 4,
+					"NaturalFreqHz": 0.7521425,
+					"DampedFreqHz": 0.7519984,
+					"DampingRatio": 0.019571206
+				},
+				{
+					"Line": 5,
+					"OpPtID": 2,
+					"ModeID": 150,
+					"RotSpeed": 6.1970162,
+					"WindSpeed": 5,
+					"NaturalFreqHz": 0.7520528,
+					"DampedFreqHz": 0.75185883,
+					"DampingRatio": 0.022708636
+				},
+				{
+					"Line": 5,
+					"OpPtID": 3,
+					"ModeID": 150,
+					"RotSpeed": 7.228738,
+					"WindSpeed": 6,
+					"NaturalFreqHz": 0.7509401,
+					"DampedFreqHz": 0.75065553,
+					"DampingRatio": 0.02752886
+				},
+				{
+					"Line": 5,
+					"OpPtID": 4,
+					"ModeID": 140,
+					"RotSpeed": 7.4444723,
+					"WindSpeed": 7,
+					"NaturalFreqHz": 0.74940276,
+					"DampedFreqHz": 0.74889666,
+					"DampingRatio": 0.036745388
+				},
+				{
+					"Line": 5,
+					"OpPtID": 5,
+					"ModeID": 155,
+					"RotSpeed": 7.4361167,
+					"WindSpeed": 8,
+					"NaturalFreqHz": 0.74850404,
+					"DampedFreqHz": 0.74782306,
+					"DampingRatio": 0.042647637
+				},
+				{
+					"Line": 5,
+					"OpPtID": 6,
+					"ModeID": 141,
+					"RotSpeed": 7.532724,
+					"WindSpeed": 9,
+					"NaturalFreqHz": 0.74724036,
+					"DampedFreqHz": 0.74634326,
+					"DampingRatio": 0.048986048
+				},
+				{
+					"Line": 5,
+					"OpPtID": 7,
+					"ModeID": 137,
+					"RotSpeed": 7.517445,
+					"WindSpeed": 10,
+					"NaturalFreqHz": 0.74611264,
+					"DampedFreqHz": 0.74489456,
+					"DampingRatio": 0.057117093
+				},
+				{
+					"Line": 5,
+					"OpPtID": 8,
+					"ModeID": 152,
+					"RotSpeed": 7.502962,
+					"WindSpeed": 11,
+					"NaturalFreqHz": 0.74821925,
+					"DampedFreqHz": 0.7475203,
+					"DampingRatio": 0.043212518
+				},
+				{
+					"Line": 5,
+					"OpPtID": 9,
+					"ModeID": 153,
+					"RotSpeed": 7.4896727,
+					"WindSpeed": 12,
+					"NaturalFreqHz": 0.7508481,
+					"DampedFreqHz": 0.7504502,
+					"DampingRatio": 0.032553006
+				},
+				{
+					"Line": 5,
+					"OpPtID": 10,
+					"ModeID": 140,
+					"RotSpeed": 7.5243683,
+					"WindSpeed": 13,
+					"NaturalFreqHz": 0.75245154,
+					"DampedFreqHz": 0.752167,
+					"DampingRatio": 0.027499057
+				},
+				{
+					"Line": 5,
+					"OpPtID": 11,
+					"ModeID": 154,
+					"RotSpeed": 7.5125113,
+					"WindSpeed": 14,
+					"NaturalFreqHz": 0.75380754,
+					"DampedFreqHz": 0.7535806,
+					"DampingRatio": 0.024536977
+				},
+				{
+					"Line": 5,
+					"OpPtID": 12,
+					"ModeID": 155,
+					"RotSpeed": 7.499142,
+					"WindSpeed": 15,
+					"NaturalFreqHz": 0.75508815,
+					"DampedFreqHz": 0.7548973,
+					"DampingRatio": 0.02248035
+				},
+				{
+					"Line": 5,
+					"OpPtID": 13,
+					"ModeID": 151,
+					"RotSpeed": 7.5088506,
+					"WindSpeed": 16,
+					"NaturalFreqHz": 0.75628144,
+					"DampedFreqHz": 0.7561156,
+					"DampingRatio": 0.020939136
+				},
+				{
+					"Line": 5,
+					"OpPtID": 14,
+					"ModeID": 151,
+					"RotSpeed": 7.510283,
+					"WindSpeed": 17,
+					"NaturalFreqHz": 0.7574638,
+					"DampedFreqHz": 0.75731677,
+					"DampingRatio": 0.019706436
+				},
+				{
+					"Line": 5,
+					"OpPtID": 15,
+					"ModeID": 157,
+					"RotSpeed": 7.507498,
+					"WindSpeed": 18,
+					"NaturalFreqHz": 0.7586324,
+					"DampedFreqHz": 0.7584972,
+					"DampingRatio": 0.018880367
+				},
+				{
+					"Line": 5,
+					"OpPtID": 16,
+					"ModeID": 147,
+					"RotSpeed": 7.4993014,
+					"WindSpeed": 21,
+					"NaturalFreqHz": 0.76188916,
+					"DampedFreqHz": 0.761765,
+					"DampingRatio": 0.018050935
+				}
+			]
+		},
+		{
+			"ID": 6,
+			"Label": "Line 7",
+			"Color": "#c78d74",
+			"Dash": null,
+			"Hidden": false,
+			"Points": [
+				{
+					"Line": 6,
+					"OpPtID": 0,
+					"ModeID": 153,
+					"RotSpeed": 5.0096407,
+					"WindSpeed": 3,
+					"NaturalFreqHz": 0.7560809,
+					"DampedFreqHz": 0.75602484,
+					"DampingRatio": 0.01218234
+				},
+				{
+					"Line": 6,
+					"OpPtID": 1,
+					"ModeID": 156,
+					"RotSpeed": 5.404106,
+					"WindSpeed": 4,
+					"NaturalFreqHz": 0.7569402,
+					"DampedFreqHz": 0.7568905,
+					"DampingRatio": 0.01145522
+				},
+				{
+					"Line": 6,
+					"OpPtID": 2,
+					"ModeID": 152,
+					"RotSpeed": 6.1970162,
+					"WindSpeed": 5,
+					"NaturalFreqHz": 0.7580904,
+					"DampedFreqHz": 0.7580385,
+					"DampingRatio": 0.011695837
+				},
+				{
+					"Line": 6,
+					"OpPtID": 3,
+					"ModeID": 153,
+					"RotSpeed": 7.228738,
+					"WindSpeed": 6,
+					"NaturalFreqHz": 0.75875115,
+					"DampedFreqHz": 0.7586825,
+					"DampingRatio": 0.013454232
+				},
+				{
+					"Line": 6,
+					"OpPtID": 4,
+					"ModeID": 141,
+					"RotSpeed": 7.4444723,
+					"WindSpeed": 7,
+					"NaturalFreqHz": 0.7578641,
+					"DampedFreqHz": 0.7577469,
+					"DampingRatio": 0.017589998
+				},
+				{
+					"Line": 6,
+					"OpPtID": 5,
+					"ModeID": 157,
+					"RotSpeed": 7.4361167,
+					"WindSpeed": 8,
+					"NaturalFreqHz": 0.7573967,
+					"DampedFreqHz": 0.75723565,
+					"DampingRatio": 0.020621417
+				},
+				{
+					"Line": 6,
+					"OpPtID": 6,
+					"ModeID": 142,
+					"RotSpeed": 7.532724,
+					"WindSpeed": 9,
+					"NaturalFreqHz": 0.75676197,
+					"DampedFreqHz": 0.7565418,
+					"DampingRatio": 0.02412075
+				},
+				{
+					"Line": 6,
+					"OpPtID": 7,
+					"ModeID": 139,
+					"RotSpeed": 7.517445,
+					"WindSpeed": 10,
+					"NaturalFreqHz": 0.7561132,
+					"DampedFreqHz": 0.75580066,
+					"DampingRatio": 0.028746456
+				},
+				{
+					"Line": 6,
+					"OpPtID": 8,
+					"ModeID": 153,
+					"RotSpeed": 7.502962,
+					"WindSpeed": 11,
+					"NaturalFreqHz": 0.75868094,
+					"DampedFreqHz": 0.7585298,
+					"DampingRatio": 0.019960947
+				},
+				{
+					"Line": 6,
+					"OpPtID": 9,
+					"ModeID": 156,
+					"RotSpeed": 7.4896727,
+					"WindSpeed": 12,
+					"NaturalFreqHz": 0.76126397,
+					"DampedFreqHz": 0.76118094,
+					"DampingRatio": 0.014766491
+				},
+				{
+					"Line": 6,
+					"OpPtID": 10,
+					"ModeID": 143,
+					"RotSpeed": 7.5243683,
+					"WindSpeed": 13,
+					"NaturalFreqHz": 0.7629277,
+					"DampedFreqHz": 0.7628603,
+					"DampingRatio": 0.013289321
+				},
+				{
+					"Line": 6,
+					"OpPtID": 11,
+					"ModeID": 158,
+					"RotSpeed": 7.5125113,
+					"WindSpeed": 14,
+					"NaturalFreqHz": 0.76428205,
+					"DampedFreqHz": 0.76421756,
+					"DampingRatio": 0.012989904
+				},
+				{
+					"Line": 6,
+					"OpPtID": 12,
+					"ModeID": 159,
+					"RotSpeed": 7.499142,
+					"WindSpeed": 15,
+					"NaturalFreqHz": 0.7655654,
+					"DampedFreqHz": 0.7654982,
+					"DampingRatio": 0.013245041
+				},
+				{
+					"Line": 6,
+					"OpPtID": 13,
+					"ModeID": 153,
+					"RotSpeed": 7.5088506,
+					"WindSpeed": 16,
+					"NaturalFreqHz": 0.76680964,
+					"DampedFreqHz": 0.7667373,
+					"DampingRatio": 0.013736647
+				},
+				{
+					"Line": 6,
+					"OpPtID": 14,
+					"ModeID": 156,
+					"RotSpeed": 7.510283,
+					"WindSpeed": 17,
+					"NaturalFreqHz": 0.76805335,
+					"DampedFreqHz": 0.76797426,
+					"DampingRatio": 0.014352503
+				},
+				{
+					"Line": 6,
+					"OpPtID": 15,
+					"ModeID": 162,
+					"RotSpeed": 7.507498,
+					"WindSpeed": 18,
+					"NaturalFreqHz": 0.76931214,
+					"DampedFreqHz": 0.76922405,
+					"DampingRatio": 0.015133069
+				},
+				{
+					"Line": 6,
+					"OpPtID": 16,
+					"ModeID": 152,
+					"RotSpeed": 7.4993014,
+					"WindSpeed": 21,
+					"NaturalFreqHz": 0.772963,
+					"DampedFreqHz": 0.77282953,
+					"DampingRatio": 0.018579928
+				}
+			]
+		},
+		{
+			"ID": 7,
+			"Label": "Line 8",
+			"Color": "#93b770",
+			"Dash": null,
+			"Hidden": false,
+			"Points": [
+				{
+					"Line": 7,
+					"OpPtID": 0,
+					"ModeID": 216,
+					"RotSpeed": 5.0096407,
+					"WindSpeed": 3,
+					"NaturalFreqHz": 1.4655018,
+					"DampedFreqHz": 1.3825021,
+					"DampingRatio": 0.33175874
+				},
+				{
+					"Line": 7,
+					"OpPtID": 1,
+					"ModeID": 210,
+					"RotSpeed": 5.404106,
+					"WindSpeed": 4,
+					"NaturalFreqHz": 1.436608,
+					"DampedFreqHz": 1.3472621,
+					"DampingRatio": 0.3471549
+				},
+				{
+					"Line": 7,
+					"OpPtID": 2,
+					"ModeID": 210,
+					"RotSpeed": 6.1970162,
+					"WindSpeed": 5,
+					"NaturalFreqHz": 1.3827717,
+					"DampedFreqHz": 1.284909,
+					"DampingRatio": 0.36950907
+				},
+				{
+					"Line": 7,
+					"OpPtID": 3,
+					"ModeID": 210,
+					"RotSpeed": 7.228738,
+					"WindSpeed": 6,
+					"NaturalFreqHz": 1.6775752,
+					"DampedFreqHz": 0.0005375784,
+					"DampingRatio": 0.99999994
+				},
+				{
+					"Line": 7,
+					"OpPtID": 4,
+					"ModeID": 201,
+					"RotSpeed": 7.4444723,
+					"WindSpeed": 7,
+					"NaturalFreqHz": 1.74422,
+					"DampedFreqHz": 0.0015850697,
+					"DampingRatio": 0.9999996
+				},
+				{
+					"Line": 7,
+					"OpPtID": 5,
+					"ModeID": 217,
+					"RotSpeed": 7.4361167,
+					"WindSpeed": 8,
+					"NaturalFreqHz": 1.7056577,
+					"DampedFreqHz": 0.0028015345,
+					"DampingRatio": 0.9999986
+				},
+				{
+					"Line": 7,
+					"OpPtID": 6,
+					"ModeID": 205,
+					"RotSpeed": 7.532724,
+					"WindSpeed": 9,
+					"NaturalFreqHz": 1.689262,
+					"DampedFreqHz": 0.00389724,
+					"DampingRatio": 0.9999973
+				},
+				{
+					"Line": 7,
+					"OpPtID": 7,
+					"ModeID": 203,
+					"RotSpeed": 7.517445,
+					"WindSpeed": 10,
+					"NaturalFreqHz": 1.6096178,
+					"DampedFreqHz": 0.0053382483,
+					"DampingRatio": 0.9999945
+				},
+				{
+					"Line": 7,
+					"OpPtID": 8,
+					"ModeID": 217,
+					"RotSpeed": 7.502962,
+					"WindSpeed": 11,
+					"NaturalFreqHz": 1.745636,
+					"DampedFreqHz": 0.0021241682,
+					"DampingRatio": 0.9999993
+				},
+				{
+					"Line": 7,
+					"OpPtID": 9,
+					"ModeID": 215,
+					"RotSpeed": 7.4896727,
+					"WindSpeed": 12,
+					"NaturalFreqHz": 1.8065745,
+					"DampedFreqHz": 0.0007951844,
+					"DampingRatio": 0.9999999
+				},
+				{
+					"Line": 7,
+					"OpPtID": 10,
+					"ModeID": 201,
+					"RotSpeed": 7.5243683,
+					"WindSpeed": 13,
+					"NaturalFreqHz": 1.852268,
+					"DampedFreqHz": 0.0024910464,
+					"DampingRatio": 0.9999991
+				},
+				{
+					"Line": 7,
+					"OpPtID": 11,
+					"ModeID": 219,
+					"RotSpeed": 7.5125113,
+					"WindSpeed": 14,
+					"NaturalFreqHz": 1.8684639,
+					"DampedFreqHz": 0.003644146,
+					"DampingRatio": 0.9999981
+				},
+				{
+					"Line": 7,
+					"OpPtID": 12,
+					"ModeID": 216,
+					"RotSpeed": 7.499142,
+					"WindSpeed": 15,
+					"NaturalFreqHz": 1.8682536,
+					"DampedFreqHz": 0.0043789367,
+					"DampingRatio": 0.99999726
+				},
+				{
+					"Line": 7,
+					"OpPtID": 13,
+					"ModeID": 211,
+					"RotSpeed": 7.5088506,
+					"WindSpeed": 16,
+					"NaturalFreqHz": 1.8679239,
+					"DampedFreqHz": 0.004960871,
+					"DampingRatio": 0.9999965
+				},
+				{
+					"Line": 7,
+					"OpPtID": 14,
+					"ModeID": 211,
+					"RotSpeed": 7.510283,
+					"WindSpeed": 17,
+					"NaturalFreqHz": 1.8579446,
+					"DampedFreqHz": 0.005271303,
+					"DampingRatio": 0.99999595
+				},
+				{
+					"Line": 7,
+					"OpPtID": 15,
+					"ModeID": 219,
+					"RotSpeed": 7.507498,
+					"WindSpeed": 18,
+					"NaturalFreqHz": 1.8549905,
+					"DampedFreqHz": 0.00557805,
+					"DampingRatio": 0.99999547
+				}
+			]
+		},
+		{
+			"ID": 8,
+			"Label": "Line 9",
+			"Color": "#7cc6b3",
+			"Dash": null,
+			"Hidden": false,
+			"Points": [
+				{
+					"Line": 8,
+					"OpPtID": 0,
+					"ModeID": 218,
+					"RotSpeed": 5.0096407,
+					"WindSpeed": 3,
+					"NaturalFreqHz": 1.5345901,
+					"DampedFreqHz": 1.4727936,
+					"DampingRatio": 0.28092095
+				},
+				{
+					"Line": 8,
+					"OpPtID": 1,
+					"ModeID": 213,
+					"RotSpeed": 5.404106,
+					"WindSpeed": 4,
+					"NaturalFreqHz": 1.5152485,
+					"DampedFreqHz": 1.44852,
+					"DampingRatio": 0.2934906
+				},
+				{
+					"Line": 8,
+					"OpPtID": 2,
+					"ModeID": 213,
+					"RotSpeed": 6.1970162,
+					"WindSpeed": 5,
+					"NaturalFreqHz": 1.4699843,
+					"DampedFreqHz": 1.3975201,
+					"DampingRatio": 0.31009963
+				},
+				{
+					"Line": 8,
+					"OpPtID": 3,
+					"ModeID": 206,
+					"RotSpeed": 7.228738,
+					"WindSpeed": 6,
+					"NaturalFreqHz": 1.429867,
+					"DampedFreqHz": 1.3506112,
+					"DampingRatio": 0.3283066
+				},
+				{
+					"Line": 8,
+					"OpPtID": 4,
+					"ModeID": 197,
+					"RotSpeed": 7.4444723,
+					"WindSpeed": 7,
+					"NaturalFreqHz": 1.413063,
+					"DampedFreqHz": 1.3334166,
+					"DampingRatio": 0.33098614
+				},
+				{
+					"Line": 8,
+					"OpPtID": 5,
+					"ModeID": 213,
+					"RotSpeed": 7.4361167,
+					"WindSpeed": 8,
+					"NaturalFreqHz": 1.4074162,
+					"DampedFreqHz": 1.328204,
+					"DampingRatio": 0.33075115
+				},
+				{
+					"Line": 8,
+					"OpPtID": 6,
+					"ModeID": 201,
+					"RotSpeed": 7.532724,
+					"WindSpeed": 9,
+					"NaturalFreqHz": 1.3989917,
+					"DampedFreqHz": 1.320091,
+					"DampingRatio": 0.33108276
+				},
+				{
+					"Line": 8,
+					"OpPtID": 7,
+					"ModeID": 199,
+					"RotSpeed": 7.517445,
+					"WindSpeed": 10,
+					"NaturalFreqHz": 1.3924516,
+					"DampedFreqHz": 1.3146724,
+					"DampingRatio": 0.32953832
+				},
+				{
+					"Line": 8,
+					"OpPtID": 8,
+					"ModeID": 214,
+					"RotSpeed": 7.502962,
+					"WindSpeed": 11,
+					"NaturalFreqHz": 1.4189572,
+					"DampedFreqHz": 1.334094,
+					"DampingRatio": 0.34064138
+				},
+				{
+					"Line": 8,
+					"OpPtID": 9,
+					"ModeID": 211,
+					"RotSpeed": 7.4896727,
+					"WindSpeed": 12,
+					"NaturalFreqHz": 1.4287858,
+					"DampedFreqHz": 1.3432229,
+					"DampingRatio": 0.34085763
+				},
+				{
+					"Line": 8,
+					"OpPtID": 10,
+					"ModeID": 196,
+					"RotSpeed": 7.5243683,
+					"WindSpeed": 13,
+					"NaturalFreqHz": 1.4222702,
+					"DampedFreqHz": 1.3406723,
+					"DampingRatio": 0.33384368
+				},
+				{
+					"Line": 8,
+					"OpPtID": 11,
+					"ModeID": 214,
+					"RotSpeed": 7.5125113,
+					"WindSpeed": 14,
+					"NaturalFreqHz": 1.4252095,
+					"DampedFreqHz": 1.3435537,
+					"DampingRatio": 0.33362457
+				},
+				{
+					"Line": 8,
+					"OpPtID": 12,
+					"ModeID": 211,
+					"RotSpeed": 7.499142,
+					"WindSpeed": 15,
+					"NaturalFreqHz": 1.4285717,
+					"DampedFreqHz": 1.3470875,
+					"DampingRatio": 0.33290282
+				},
+				{
+					"Line": 8,
+					"OpPtID": 13,
+					"ModeID": 206,
+					"RotSpeed": 7.5088506,
+					"WindSpeed": 16,
+					"NaturalFreqHz": 1.4315528,
+					"DampedFreqHz": 1.3503228,
+					"DampingRatio": 0.33206216
+				},
+				{
+					"Line": 8,
+					"OpPtID": 14,
+					"ModeID": 206,
+					"RotSpeed": 7.510283,
+					"WindSpeed": 17,
+					"NaturalFreqHz": 1.4346536,
+					"DampedFreqHz": 1.3538706,
+					"DampingRatio": 0.3308263
+				},
+				{
+					"Line": 8,
+					"OpPtID": 15,
+					"ModeID": 215,
+					"RotSpeed": 7.507498,
+					"WindSpeed": 18,
+					"NaturalFreqHz": 1.4362313,
+					"DampedFreqHz": 1.3558891,
+					"DampingRatio": 0.3297727
+				},
+				{
+					"Line": 8,
+					"OpPtID": 16,
+					"ModeID": 202,
+					"RotSpeed": 7.4993014,
+					"WindSpeed": 21,
+					"NaturalFreqHz": 1.4296652,
+					"DampedFreqHz": 1.3468608,
+					"DampingRatio": 0.3353846
+				}
+			]
+		},
+		{
+			"ID": 9,
+			"Label": "Line 10",
+			"Color": "#a9b4e8",
+			"Dash": null,
+			"Hidden": false,
+			"Points": [
+				{
+					"Line": 9,
+					"OpPtID": 0,
+					"ModeID": 217,
+					"RotSpeed": 5.0096407,
+					"WindSpeed": 3,
+					"NaturalFreqHz": 1.5279707,
+					"DampedFreqHz": 1.4672507,
+					"DampingRatio": 0.27910343
+				},
+				{
+					"Line": 9,
+					"OpPtID": 1,
+					"ModeID": 212,
+					"RotSpeed": 5.404106,
+					"WindSpeed": 4,
+					"NaturalFreqHz": 1.5068865,
+					"DampedFreqHz": 1.4416419,
+					"DampingRatio": 0.29106787
+				},
+				{
+					"Line": 9,
+					"OpPtID": 2,
+					"ModeID": 214,
+					"RotSpeed": 6.1970162,
+					"WindSpeed": 5,
+					"NaturalFreqHz": 1.4796895,
+					"DampedFreqHz": 1.4049534,
+					"DampingRatio": 0.31379107
+				},
+				{
+					"Line": 9,
+					"OpPtID": 3,
+					"ModeID": 207,
+					"RotSpeed": 7.228738,
+					"WindSpeed": 6,
+					"NaturalFreqHz": 1.4404386,
+					"DampedFreqHz": 1.3578508,
+					"DampingRatio": 0.3337411
+				},
+				{
+					"Line": 9,
+					"OpPtID": 4,
+					"ModeID": 198,
+					"RotSpeed": 7.4444723,
+					"WindSpeed": 7,
+					"NaturalFreqHz": 1.4261032,
+					"DampedFreqHz": 1.3422486,
+					"DampingRatio": 0.33784932
+				},
+				{
+					"Line": 9,
+					"OpPtID": 5,
+					"ModeID": 214,
+					"RotSpeed": 7.4361167,
+					"WindSpeed": 8,
+					"NaturalFreqHz": 1.4219872,
+					"DampedFreqHz": 1.3380438,
+					"DampingRatio": 0.33849666
+				},
+				{
+					"Line": 9,
+					"OpPtID": 6,
+					"ModeID": 202,
+					"RotSpeed": 7.532724,
+					"WindSpeed": 9,
+					"NaturalFreqHz": 1.4147029,
+					"DampedFreqHz": 1.3305528,
+					"DampingRatio": 0.33974513
+				},
+				{
+					"Line": 9,
+					"OpPtID": 7,
+					"ModeID": 200,
+					"RotSpeed": 7.517445,
+					"WindSpeed": 10,
+					"NaturalFreqHz": 1.4098362,
+					"DampedFreqHz": 1.3262645,
+					"DampingRatio": 0.33917728
+				},
+				{
+					"Line": 9,
+					"OpPtID": 8,
+					"ModeID": 213,
+					"RotSpeed": 7.502962,
+					"WindSpeed": 11,
+					"NaturalFreqHz": 1.4050357,
+					"DampedFreqHz": 1.325451,
+					"DampingRatio": 0.33177796
+				},
+				{
+					"Line": 9,
+					"OpPtID": 9,
+					"ModeID": 210,
+					"RotSpeed": 7.4896727,
+					"WindSpeed": 12,
+					"NaturalFreqHz": 1.4178119,
+					"DampedFreqHz": 1.3368635,
+					"DampingRatio": 0.33305842
+				},
+				{
+					"Line": 9,
+					"OpPtID": 10,
+					"ModeID": 197,
+					"RotSpeed": 7.5243683,
+					"WindSpeed": 13,
+					"NaturalFreqHz": 1.4313836,
+					"DampedFreqHz": 1.3455286,
+					"DampingRatio": 0.3411206
+				},
+				{
+					"Line": 9,
+					"OpPtID": 11,
+					"ModeID": 215,
+					"RotSpeed": 7.5125113,
+					"WindSpeed": 14,
+					"NaturalFreqHz": 1.4330026,
+					"DampedFreqHz": 1.3473587,
+					"DampingRatio": 0.3405273
+				},
+				{
+					"Line": 9,
+					"OpPtID": 12,
+					"ModeID": 212,
+					"RotSpeed": 7.499142,
+					"WindSpeed": 15,
+					"NaturalFreqHz": 1.4353837,
+					"DampedFreqHz": 1.3501296,
+					"DampingRatio": 0.3395018
+				},
+				{
+					"Line": 9,
+					"OpPtID": 13,
+					"ModeID": 207,
+					"RotSpeed": 7.5088506,
+					"WindSpeed": 16,
+					"NaturalFreqHz": 1.4374775,
+					"DampedFreqHz": 1.3526762,
+					"DampingRatio": 0.33838755
+				},
+				{
+					"Line": 9,
+					"OpPtID": 14,
+					"ModeID": 207,
+					"RotSpeed": 7.510283,
+					"WindSpeed": 17,
+					"NaturalFreqHz": 1.4398953,
+					"DampedFreqHz": 1.3557029,
+					"DampingRatio": 0.33693248
+				},
+				{
+					"Line": 9,
+					"OpPtID": 15,
+					"ModeID": 216,
+					"RotSpeed": 7.507498,
+					"WindSpeed": 18,
+					"NaturalFreqHz": 1.4407741,
+					"DampedFreqHz": 1.3571694,
+					"DampingRatio": 0.3356904
+				},
+				{
+					"Line": 9,
+					"OpPtID": 16,
+					"ModeID": 201,
+					"RotSpeed": 7.4993014,
+					"WindSpeed": 21,
+					"NaturalFreqHz": 1.4270389,
+					"DampedFreqHz": 1.347265,
+					"DampingRatio": 0.329664
+				}
+			]
+		},
+		{
+			"ID": 10,
+			"Label": "Line 11",
+			"Color": "#e2a9d7",
+			"Dash": null,
+			"Hidden": false,
+			"Points": [
+				{
+					"Line": 10,
+					"OpPtID": 0,
+					"ModeID": 219,
+					"RotSpeed": 5.0096407,
+					"WindSpeed": 3,
+					"NaturalFreqHz": 1.7550843,
+					"DampedFreqHz": 1.7548572,
+					"DampingRatio": 0.016085805
+				},
+				{
+					"Line": 10,
+					"OpPtID": 1,
+					"ModeID": 214,
+					"RotSpeed": 5.404106,
+					"WindSpeed": 4,
+					"NaturalFreqHz": 1.7568418,
+					"DampedFreqHz": 1.756616,
+					"DampingRatio": 0.016032364
+				},
+				{
+					"Line": 10,
+					"OpPtID": 2,
+					"ModeID": 215,
+					"RotSpeed": 6.1970162,
+					"WindSpeed": 5,
+					"NaturalFreqHz": 1.7597139,
+					"DampedFreqHz": 1.7594961,
+					"DampingRatio": 0.015732178
+				},
+				{
+					"Line": 10,
+					"OpPtID": 3,
+					"ModeID": 211,
+					"RotSpeed": 7.228738,
+					"WindSpeed": 6,
+					"NaturalFreqHz": 1.7631882,
+					"DampedFreqHz": 1.7629637,
+					"DampingRatio": 0.015963571
+				},
+				{
+					"Line": 10,
+					"OpPtID": 4,
+					"ModeID": 202,
+					"RotSpeed": 7.4444723,
+					"WindSpeed": 7,
+					"NaturalFreqHz": 1.7635782,
+					"DampedFreqHz": 1.7633,
+					"DampingRatio": 0.017762646
+				},
+				{
+					"Line": 10,
+					"OpPtID": 5,
+					"ModeID": 218,
+					"RotSpeed": 7.4361167,
+					"WindSpeed": 8,
+					"NaturalFreqHz": 1.7625172,
+					"DampedFreqHz": 1.7622,
+					"DampingRatio": 0.018973181
+				},
+				{
+					"Line": 10,
+					"OpPtID": 6,
+					"ModeID": 206,
+					"RotSpeed": 7.532724,
+					"WindSpeed": 9,
+					"NaturalFreqHz": 1.7612432,
+					"DampedFreqHz": 1.7608836,
+					"DampingRatio": 0.02020758
+				},
+				{
+					"Line": 10,
+					"OpPtID": 7,
+					"ModeID": 204,
+					"RotSpeed": 7.517445,
+					"WindSpeed": 10,
+					"NaturalFreqHz": 1.7597766,
+					"DampedFreqHz": 1.7593622,
+					"DampingRatio": 0.021701884
+				},
+				{
+					"Line": 10,
+					"OpPtID": 8,
+					"ModeID": 218,
+					"RotSpeed": 7.502962,
+					"WindSpeed": 11,
+					"NaturalFreqHz": 1.759769,
+					"DampedFreqHz": 1.7594284,
+					"DampingRatio": 0.01967398
+				},
+				{
+					"Line": 10,
+					"OpPtID": 9,
+					"ModeID": 214,
+					"RotSpeed": 7.4896727,
+					"WindSpeed": 12,
+					"NaturalFreqHz": 1.7601155,
+					"DampedFreqHz": 1.7597417,
+					"DampingRatio": 0.02060977
+				},
+				{
+					"Line": 10,
+					"OpPtID": 10,
+					"ModeID": 200,
+					"RotSpeed": 7.5243683,
+					"WindSpeed": 13,
+					"NaturalFreqHz": 1.7601976,
+					"DampedFreqHz": 1.7597368,
+					"DampingRatio": 0.022883277
+				},
+				{
+					"Line": 10,
+					"OpPtID": 11,
+					"ModeID": 218,
+					"RotSpeed": 7.5125113,
+					"WindSpeed": 14,
+					"NaturalFreqHz": 1.7602152,
+					"DampedFreqHz": 1.7596292,
+					"DampingRatio": 0.025800617
+				},
+				{
+					"Line": 10,
+					"OpPtID": 12,
+					"ModeID": 215,
+					"RotSpeed": 7.499142,
+					"WindSpeed": 15,
+					"NaturalFreqHz": 1.7605952,
+					"DampedFreqHz": 1.7598512,
+					"DampingRatio": 0.029068105
+				},
+				{
+					"Line": 10,
+					"OpPtID": 13,
+					"ModeID": 210,
+					"RotSpeed": 7.5088506,
+					"WindSpeed": 16,
+					"NaturalFreqHz": 1.7614418,
+					"DampedFreqHz": 1.7605035,
+					"DampingRatio": 0.03263571
+				},
+				{
+					"Line": 10,
+					"OpPtID": 14,
+					"ModeID": 210,
+					"RotSpeed": 7.510283,
+					"WindSpeed": 17,
+					"NaturalFreqHz": 1.7629358,
+					"DampedFreqHz": 1.7617725,
+					"DampingRatio": 0.0363215
+				},
+				{
+					"Line": 10,
+					"OpPtID": 15,
+					"ModeID": 218,
+					"RotSpeed": 7.507498,
+					"WindSpeed": 18,
+					"NaturalFreqHz": 1.7646649,
+					"DampedFreqHz": 1.7632387,
+					"DampingRatio": 0.04019683
+				},
+				{
+					"Line": 10,
+					"OpPtID": 16,
+					"ModeID": 205,
+					"RotSpeed": 7.4993014,
+					"WindSpeed": 21,
+					"NaturalFreqHz": 1.7702484,
+					"DampedFreqHz": 1.7678372,
+					"DampingRatio": 0.052176356
+				}
+			]
+		}
+	]
+}

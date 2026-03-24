@@ -1,0 +1,29 @@
+# MATLAB and Simulink
+*.asv
+*.m~
+*.slxc
+*.slx~
+slprj/
+output/
+*.hst
+*.out
+*.log
+__pycache__/
+*.pyc
+*.pyo
+*.mat
+*.fig
+*.p
+*.mex*
+*.rtw
+codegen/
+build/
+dist/
+*.tmp
+*.bak
+*.orig
+*.rej
+
+# OS files
+.DS_Store
+Thumbs.db
